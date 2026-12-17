@@ -88,3 +88,10 @@ plano como base y el **violeta** como color de marca, con un **acento citrón
 (lima)** —deliberadamente ni azul ni morado— para el elemento resaltado. Un solo
 acento, tipografía no genérica y conectores con significado (citrón = requisito,
 violeta = lo que habilita).
+
+## PWA e íconos
+
+- La app es instalable (manifest + service worker con `vite-plugin-pwa`) y funciona sin internet, porque el pensum viaja dentro del bundle.
+  - iPhone: Safari > Compartir > "Agregar a pantalla de inicio".
+  - Android: Chrome > menú > "Instalar app".
+- El ícono "ISO." (Manrope ExtraBold, punto citrón) se genera con `python scripts/make_icons.py` y sale en `frontend/public/`.

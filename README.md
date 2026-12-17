@@ -9,7 +9,7 @@ hay que aprobar antes (en citrón) y lo que esa materia habilita (en violeta).
 
 - **Frontend:** Vite + React + TypeScript (sin framework de UI; CSS propio con design tokens).
 - **Backend:** FastAPI (Python) que sirve los datos del pensum y calcula cadenas y totales.
-- **Tipografía:** Schibsted Grotesk + Hanken Grotesk (auto-alojadas vía `@fontsource`).
+- **Tipografía:** Manrope + JetBrains Mono (auto-alojadas vía `@fontsource`, las mismas de Infodatech).
 
 ## Estructura
 

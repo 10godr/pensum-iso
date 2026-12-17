@@ -1,0 +1,27 @@
+# deps
+node_modules/
+frontend/node_modules/
+
+# builds
+dist/
+frontend/dist/
+*.tsbuildinfo
+frontend/.tsbuild/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/.venv/
+
+# env / local
+.env
+.env.local
+frontend/.env
+frontend/.env.local
+
+# editor / os
+.DS_Store
+.vscode/
+.idea/

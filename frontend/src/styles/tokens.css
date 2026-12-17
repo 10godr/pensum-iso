@@ -1,0 +1,72 @@
+/* ---------------------------------------------------------------------------
+   Design tokens — Pensum ISO
+   Dirección: índigo nocturno + violeta como marca, acento citrón (lima).
+   El acento NO es azul ni morado a propósito: evita el look genérico de IA
+   y da un punto de contraste cálido-frío.
+--------------------------------------------------------------------------- */
+:root {
+  /* superficies (índigo profundo, de atrás hacia adelante) */
+  --bg: #0b0a16;
+  --bg-deep: #08070f;
+  --surface-1: #131029;
+  --surface-2: #191636;
+  --surface-3: #221d49;
+  --border: #2c2755;
+  --border-strong: #3b3570;
+
+  /* texto */
+  --text: #ece9fb;
+  --text-dim: #aaa4d2;
+  --text-faint: #736e9c;
+
+  /* marca: violeta */
+  --violet: #9d8cff;
+  --violet-strong: #7c67ff;
+  --violet-soft: #2a2456;
+
+  /* acento: citrón */
+  --citron: #cdf24e;
+  --citron-strong: #d9ff5c;
+  --citron-ink: #15180a;
+  --citron-soft: #30340f;
+
+  /* conectores del grafo */
+  --wire: #3b3566;
+  --wire-dim: #211c3d;
+
+  /* roles de resaltado de cadena */
+  --req: var(--citron);     /* prerrequisitos (lo que debes aprobar antes) */
+  --unlock: var(--violet);  /* lo que esa materia habilita */
+
+  /* radios (una sola escala) */
+  --r-xs: 7px;
+  --r-sm: 10px;
+  --r-card: 14px;
+  --r-pill: 999px;
+
+  /* sombras tintadas al índigo */
+  --shadow-1: 0 1px 0 rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 8px 24px rgba(5, 3, 20, 0.5);
+  --shadow-pop: 0 -10px 30px rgba(5, 3, 20, 0.55);
+  --glow-citron: 0 0 0 1px var(--citron), 0 6px 22px rgba(205, 242, 78, 0.12);
+
+  /* tipografía */
+  --font-display: "Schibsted Grotesk Variable", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* curvas y tiempos (Emil) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* layout del grafo */
+  --col-w: 188px;
+  --col-gap: 54px;
+}
+
+@media (max-width: 560px) {
+  :root {
+    --col-w: 168px;
+    --col-gap: 46px;
+  }
+}
